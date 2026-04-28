@@ -1,0 +1,62 @@
+.auth-container {
+  min-height: 100vh;
+  width: 100%;
+  background: var(--bg-primary);
+  /* Optional: cool SVG or gradient background for auth */
+  background-image: radial-gradient(circle at 10% 20%, rgba(24, 119, 242, 0.05) 0%, transparent 50%),
+                    radial-gradient(circle at 90% 80%, rgba(0, 198, 255, 0.05) 0%, transparent 50%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2.5rem 2rem;
+  margin: 1rem;
+}
+
+.gap-md {
+  gap: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1rem 0;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 1rem;
+}
+
+.divider:not(:empty)::after {
+  margin-left: 1rem;
+}
+
+.gap-sm {
+  gap: 8px;
+}
+
+.btn-secondary {
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.btn-secondary:hover {
+  background-color: #f8f9fa !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transform: translateY(-1px);
+}

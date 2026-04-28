@@ -1,0 +1,179 @@
+/* Feed & Posts CSS */
+.feed-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Create Post Card */
+.create-post-card {
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.create-post-top {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cp-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cp-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  resize: none;
+  font-size: 1.1rem;
+  font-family: inherit;
+  color: var(--text-main);
+  outline: none;
+  padding-top: 12px;
+}
+
+.cp-input::placeholder {
+  color: var(--text-muted);
+}
+
+.create-post-bottom {
+  border-top: 1px solid var(--border-light);
+  padding-top: 12px;
+  margin-top: 8px;
+}
+
+.cp-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.cp-preview {
+  margin: 10px 0;
+  padding: 8px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+/* Post Card */
+.post-card {
+  margin-bottom: 20px;
+}
+
+.post-header {
+  padding: 16px;
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  color: var(--text-main);
+}
+
+.post-time {
+  font-size: 0.8rem;
+}
+
+.post-body {
+  padding: 0 16px 12px;
+}
+
+.post-content {
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+}
+
+.post-media-grid {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+}
+
+.post-media-item {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.post-actions {
+  padding: 8px 16px;
+  border-top: 1px solid var(--border-light);
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.action-btn:hover {
+  background: var(--bg-surface);
+  color: var(--text-main);
+}
+
+.action-btn.liked {
+  color: #f91880;
+}
+
+.post-comments-section {
+  padding: 16px;
+  border-top: 1px solid var(--border-light);
+  background-color: var(--bg-surface);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+.comment-input-area {
+  margin-bottom: 16px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+}
+
+.comment-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.comment-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.comment-bubble {
+  background-color: var(--bg-card);
+  padding: 8px 12px;
+  border-radius: 18px;
+  font-size: 0.9rem;
+}
+
+.comment-bubble strong {
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 2px;
+}
